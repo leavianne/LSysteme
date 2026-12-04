@@ -3646,7 +3646,7 @@ which is provided to fool Hyperref.}}
 
 \def\@biblabel#1{[#1]}
 
-\def\thebibliography#1{\section*{\color{black}}%
+\def\thebibliography#1{\section*{\refname}%
     \addcontentsline{toc}{section}{\refname}%
     % V1.6 add some rubber space here and provide a command trigger
     \footnotesize \vskip 0.3\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip%
@@ -3654,7 +3654,7 @@ which is provided to fool Hyperref.}}
     {\settowidth\labelwidth{\@biblabel{#1}}%
     \leftmargin\labelwidth
     \advance\leftmargin\labelsep\relax
-    \itemsep 0pt plus pt\relax%
+    \itemsep 0pt\relax%
     \usecounter{enumiv}%
     \let\p@enumiv\@empty
     \renewcommand\theenumiv{\@arabic\c@enumiv}}%

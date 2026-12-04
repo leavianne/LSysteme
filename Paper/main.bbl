@@ -21,10 +21,18 @@
 \providecommand{\BIBdecl}{\relax}
 \BIBdecl
 
-\bibitem{schluessel_jahr}
-V.~Nachname and V.~Nachname2, ``Titel des konferenzbeitrags,'' in \emph{Name
-  der Konferenz oder des Tagungsbands}, ser. Kürzel 'JJ.\hskip 1em plus 0.5em
-  minus 0.4em\relax Verlagsort, Land: Name des Verlags, 2026, pp.
-  Startseite--Endseite.
+\bibitem{Lindenmayer1968}
+A.~Lindenmayer, ``Mathematical models for cellular interactions in development
+  i. filaments with one-sided inputs,'' \emph{Journal of Theoretical Biology},
+  vol.~18, no.~3, pp. 280--299, 1968.
+
+\bibitem{Prusinkiewicz2003}
+P.~Prusinkiewicz, J.~Hanan, M.~Hammel, and R.~Mech, ``L-systems: From the
+  theory to visual models of plants,'' in \emph{Plants to Ecosystems}, 2003,
+  pp. 1--27.
+
+\bibitem{Rozenberg1974}
+G.~Rozenberg, ``Theory of l systems: From the point of view of formal language
+  theory,'' 1974.
 
 \end{thebibliography}

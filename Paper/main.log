@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.2.7)  23 NOV 2026 10:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.1) (preloaded format=pdflatex 2026.11.28)  28 NOV 2026 16:07
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -331,76 +331,27 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
 )
 \Hy@SectionHShift=\skip62
-)
-
-Package hyperref Warning: Unexpected value for option `hidelinks'
-(hyperref)                is ignored on input line 9.
-
-(C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
+) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
 Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
-) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
-Package: caption 2023/08/05 v3.6o Customizing captions (AR)
- (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
-Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen175
-\captionmargin=\dimen176
-\caption@leftmargin=\dimen177
-\caption@rightmargin=\dimen178
-\caption@width=\dimen179
-\caption@indent=\dimen180
-\caption@parindent=\dimen181
-\caption@hangindent=\dimen182
-Package caption Info: Unknown document class (or package),
-(caption)             standard defaults will be used.
-Package caption Info: \@makecaption = \long macro:#1#2->\fontencoding {T1} \fontfamily {phv} \fontseries {m} \fontshape {n} \fontsize {8}{10} \selectfont \scshape \ifx \@captype \@IEEEtablestring \@IEEEtablecaptionsabspace \begin {center} \if@myimage \ifdim \width > 255pt {\strut #1\color {black}}\\ {\footnotesize \scshape \if \boldmath #2\color {black}\null \else \strut \stupiddouble {\boldmath #2\color {black}\normalcolor }\fi } \else {\strut #1\color {black}}\\ {\footnotesize \scshape \if \boldmath #2\color {black}\null \else \strut \stupidsingle {\boldmath #2\color {black}\normalcolor }\fi } \fi \else \ifdim \width > 255pt {\strut #1}\\ {\footnotesize \scshape \if \boldmath #2\null \else \strut \stupiddouble {\boldmath #2\color {black}}\fi } \else {\strut #1}\\ {\if \boldmath #2\null \else \strut \stupidsingle {\boldmath #2\color {black}}\fi } \fi \fi \end {center}\@IEEEtablecaptionsbespace \else \@IEEEfigurecaptionsepspace \setbox \@tempboxa \hbox {\footnotesize #1.\color {black}\normalcolor ~~\sf \boldmath #2}\ifdim \wd \@tempboxa >\hsize \setbox \@tempboxa \hbox {\footnotesize #1.\color {black}\normalcolor ~~ }\parbox [t]{\hsize }{\footnotesize \noindent \unhbox \@tempboxa \sf \boldmath #2}\else \ifcenterfigcaptions \hbox to\hsize {\footnotesize \hfil \box \@tempboxa \hfil }\else \hbox to\hsize {\footnotesize \box \@tempboxa \hfil }\fi \fi \fi \color {black} on input line 1175.
-)
-
-Package caption Warning: Unknown document class (or package),
-(caption)                standard defaults will be used.
-See the caption package documentation for explanation.
-
-\c@caption@flags=\count326
-\c@continuedfloat=\count327
-Package caption Info: float package is loaded.
-Package caption Info: hyperref package is loaded.
-) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/subfigure\subfigure.sty
-Package: subfigure 2002/07/30 v2.1.4 subfigure package
-\subfigtopskip=\skip63
-\subfigcapskip=\skip64
-\subfigcaptopadj=\dimen183
-\subfigbottomskip=\skip65
-\subfigcapmargin=\dimen184
-\subfiglabelskip=\skip66
-\c@subfigure=\count328
-\c@lofdepth=\count329
-\c@subtable=\count330
-\c@lotdepth=\count331
-
-****************************************
-* Local config file subfigure.cfg used *
-****************************************
-(C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/subfigure\subfigure.cfg)
-\subfig@top=\skip67
-\subfig@bottom=\skip68
 ) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
-\lst@mode=\count332
+\lst@mode=\count326
 \lst@gtempboxa=\box59
 \lst@token=\toks27
-\lst@length=\count333
-\lst@currlwidth=\dimen185
-\lst@column=\count334
-\lst@pos=\count335
-\lst@lostspace=\dimen186
-\lst@width=\dimen187
-\lst@newlines=\count336
-\lst@lineno=\count337
-\lst@maxwidth=\dimen188
+\lst@length=\count327
+\lst@currlwidth=\dimen175
+\lst@column=\count328
+\lst@pos=\count329
+\lst@lostspace=\dimen176
+\lst@width=\dimen177
+\lst@newlines=\count330
+\lst@lineno=\count331
+\lst@maxwidth=\dimen178
  (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 ) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count338
-\lst@skipnumbers=\count339
+\c@lstnumber=\count332
+\lst@skipnumbers=\count333
 \lst@framebox=\box60
 ) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
@@ -413,133 +364,161 @@ Package: listings 2025/11/14 1.11b (Carsten Heinz)
     but found:
         2025/11/14 1.11b (Carsten Heinz)
     so I'm assuming it got fixed.
-(C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+(C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2026/01/26 v26.2 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+\babel@savecnt=\count334
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2078.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2080.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2082.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2083.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2084.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2086.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2111.
+\U@D=\dimen179
+\l@unhyphenated=\language79
+ (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count335
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4206.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
+) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/invalid\babel-ngerman.tex)
+Package babel Info: Importing font and identification data for ngerman
+(babel)             from babel-de.ini. Reported on input line 4330.
+ (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/babel-german\ngerman.ldf
+Language: ngerman 
+ (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/babel-german\babel-german.def
+Package babel Info: Making " an active character on input line 459.
+))) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks28
+\inpenc@posthook=\toks29
+) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count340
-) (main.aux)
+\l__color_backend_stack_int=\count336
+) (main.aux
+Package babel Info: 'ngerman' activates 'german' shorthands.
+(babel)             Reported on input line 14.
+)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
  (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count341
-\scratchdimen=\dimen189
+\scratchcounter=\count337
+\scratchdimen=\dimen180
 \scratchbox=\box61
-\nofMPsegments=\count342
-\nofMParguments=\count343
-\everyMPshowfont=\toks28
-\MPscratchCnt=\count344
-\MPscratchDim=\dimen190
-\MPnumerator=\count345
-\makeMPintoPDFobject=\count346
-\everyMPtoPDFconversion=\toks29
+\nofMPsegments=\count338
+\nofMParguments=\count339
+\everyMPshowfont=\toks30
+\MPscratchCnt=\count340
+\MPscratchDim=\dimen181
+\MPnumerator=\count341
+\makeMPintoPDFobject=\count342
+\everyMPtoPDFconversion=\toks31
 ) (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+ (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
+Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
+)
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+Package grfext Info: Graphics extension search list:
+(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps]
+(grfext)             \AppendGraphicsExtensions on input line 504.
  (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 44.
+Package hyperref Info: Link coloring OFF on input line 46.
+ (main.out) (main.out)
 \@outlinefile=\write3
 \openout3 = `main.out'.
 
-Package caption Info: Begin \AtBeginDocument code.
-Package caption Info: listings package is loaded.
-Package caption Info: subfigure package is loaded.
-Package caption Info: End \AtBeginDocument code.
-\c@lstlisting=\count347
-Package color Info: Redefining color nblue on input line 49.
-Package color Info: Redefining color mblue on input line 49.
-LaTeX Font Info:    Trying to load font information for OT1+phv on input line 49.
+\c@lstlisting=\count343
+Package color Info: Redefining color nblue on input line 51.
+Package color Info: Redefining color mblue on input line 51.
+LaTeX Font Info:    Trying to load font information for OT1+phv on input line 51.
  (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1phv.fd
 File: ot1phv.fd 2020/03/25 scalable font definitions for OT1/phv.
 )
-LaTeX Font Info:    Calculating math sizes for size <11> on input line 49.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 49.
- (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 49.
- (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-Overfull \hbox (516.0pt too wide) in paragraph at lines 49--49
- []$[]$[] 
+Overfull \hbox (516.0pt too wide) in paragraph at lines 51--51
+ [][][] 
  []
 
-Package color Info: Redefining color nblue on input line 49.
-Package color Info: Redefining color mblue on input line 49.
+Package color Info: Redefining color nblue on input line 51.
+Package color Info: Redefining color mblue on input line 51.
 
-Overfull \hbox (516.0pt too wide) in paragraph at lines 49--49
- []$[]$[] 
+Overfull \hbox (516.0pt too wide) in paragraph at lines 51--51
+ [][][] 
  []
 
-Package color Info: Redefining color nblue on input line 50.
-Package color Info: Redefining color mblue on input line 50.
+Package color Info: Redefining color nblue on input line 52.
+Package color Info: Redefining color mblue on input line 52.
 LaTeX Font Info:    Font shape `OT1/phv/b/it' in size <9> not available
-(Font)              Font shape `OT1/phv/b/sl' tried instead on input line 50.
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 54.
+(Font)              Font shape `OT1/phv/b/sl' tried instead on input line 52.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 56.
 (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 )
 LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <10> not available
-(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 56.
-
-
-LaTeX Warning: Citation `schluessel_jahr' on page 1 undefined on input line 114.
-
-<img/image.png, id=3, 1541.76pt x 1027.84pt>
+(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 58.
+ (main.bbl)
+<img/image.png, id=139, 1541.76pt x 1027.84pt>
 File: img/image.png Graphic file (type png)
 <use img/image.png>
-Package pdftex.def Info: img/image.png  used on input line 120.
+Package pdftex.def Info: img/image.png  used on input line 126.
 (pdftex.def)             Requested size: 258.0pt x 171.98586pt.
 
-Overfull \hbox (6.0pt too wide) in paragraph at lines 120--121
+Overfull \hbox (6.0pt too wide) in paragraph at lines 126--127
  [][] 
  []
 
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
+LaTeX Font Info:    Trying to load font information for U+msa on input line 127.
+(C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 127.
+ (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
 File: img/image.png Graphic file (type png)
 <use img/image.png>
-Package pdftex.def Info: img/image.png  used on input line 127.
+Package pdftex.def Info: img/image.png  used on input line 135.
 (pdftex.def)             Requested size: 123.84283pt x 82.55823pt.
 File: img/image.png Graphic file (type png)
 <use img/image.png>
-Package pdftex.def Info: img/image.png  used on input line 128.
+Package pdftex.def Info: img/image.png  used on input line 140.
 (pdftex.def)             Requested size: 123.84283pt x 82.55823pt.
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-
-LaTeX Warning: Reference `fig:labeltest' on page 1 undefined on input line 136.
-
-LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 140.
-(C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 153.
+ (C:\Users\lea-e\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
 )
 LaTeX Font Info:    Font shape `OT1/pcr/m/it' in size <7> not available
-(Font)              Font shape `OT1/pcr/m/sl' tried instead on input line 143.
+(Font)              Font shape `OT1/pcr/m/sl' tried instead on input line 156.
 Package epstopdf Info: Source file: <logo.eps>
 (epstopdf)                    date: 2026-11-16 15:50:33
 (epstopdf)                    size: 1439330 bytes
@@ -547,12 +526,12 @@ Package epstopdf Info: Source file: <logo.eps>
 (epstopdf)                    date: 2026-11-16 15:50:33
 (epstopdf)                    size: 10319 bytes
 (epstopdf)             Command: <miktex-epstopdf --outfile=logo-eps-converted-to.pdf logo.eps>
-(epstopdf)             \includegraphics on input line 149.
+(epstopdf)             \includegraphics on input line 162.
 Package epstopdf Info: Output file is already uptodate.
-<logo-eps-converted-to.pdf, id=4, 398.48875pt x 183.68625pt>
+<logo-eps-converted-to.pdf, id=141, 398.48875pt x 183.68625pt>
 File: logo-eps-converted-to.pdf Graphic file (type pdf)
 <use logo-eps-converted-to.pdf>
-Package pdftex.def Info: logo-eps-converted-to.pdf  used on input line 149.
+Package pdftex.def Info: logo-eps-converted-to.pdf  used on input line 162.
 (pdftex.def)             Requested size: 43.38394pt x 20.0pt.
 
 Overfull \hbox (295.0pt too wide) has occurred while \output is active
@@ -570,73 +549,34 @@ Overfull \vbox (14.37952pt too high) has occurred while \output is active []
  [1{C:/Users/lea-e/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}
 
 
- <./logo-eps-converted-to.pdf> <./img/image.png (PNG copy)>] (main.bbl
-main.bbl:2: Undefined control sequence.
-<argument> \refname 
-                    
-l.2 \begin{thebibliography}{1}
-                              
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
 
-main.bbl:2: Undefined control sequence.
-<argument> ...ct \contentsline {section}{\refname 
-                                                  }{\thepage }{\@currentHref...
-l.2 \begin{thebibliography}{1}
-                              
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
 
-main.bbl:2: Missing number, treated as zero.
-<to be read again> 
-                   p
-l.2 \begin{thebibliography}{1}
-                              
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+pdfTeX warning: pdflatex: pop empty color page stack 0
 
-) [2
+
+pdfTeX warning: pdflatex: pop empty color page stack 0
+ <./logo-eps-converted-to.pdf> <./img/image.png (PNG copy)>] [2
 
 ] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  F085331D1543D3398CD3FD645C989C70;7021.
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 8420A377DA0AAF84C2F75AB7BC21A370;6887.
  ) 
 Here is how much of TeX's memory you used:
- 14281 strings out of 467866
- 222915 string characters out of 5418326
- 842164 words of memory out of 5000000
- 42924 multiletter control sequences out of 15000+600000
- 682962 words of font info for 139 fonts, out of 8000000 for 9000
+ 14172 strings out of 467866
+ 220844 string characters out of 5418324
+ 841333 words of memory out of 5000000
+ 42793 multiletter control sequences out of 15000+600000
+ 686007 words of font info for 132 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,19n,79p,728b,1256s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrb8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrro8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (2 pages, 1998084 bytes).
+ 75i,19n,79p,728b,1251s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrb8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrro8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/lea-e/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on main.pdf (2 pages, 2006704 bytes).
 PDF statistics:
- 132 PDF objects out of 1000 (max. 8388607)
- 50 named destinations out of 1000 (max. 500000)
- 11 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 232 PDF objects out of 1000 (max. 8388607)
+ 51 named destinations out of 1000 (max. 500000)
+ 283 words of extra memory for PDF output out of 10000 (max. 10000000)
 

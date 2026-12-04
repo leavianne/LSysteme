@@ -4,13 +4,16 @@
 \usepackage{amsmath,amssymb,amsfonts}
 \usepackage{algorithmic}
 \usepackage{graphicx}
-\usepackage{algorithm,algorithmic}
+\usepackage{algorithm}
 \usepackage{hyperref}
-\hypersetup{hidelinks=true}
+\hypersetup{hidelinks}
 \usepackage{textcomp}
-\usepackage{caption}
-\usepackage{subfigure}
 \usepackage{listings}
+\usepackage[ngerman]{babel}
+\usepackage[utf8]{inputenc}
+
+\providecommand{\refname}{Literaturverzeichnis}
+\providecommand{\bibname}{Literaturverzeichnis}
 
 % Farben für die Syntax-Hervorhebung definieren
 \definecolor{codegreen}{rgb}{0,0.6,0}
@@ -36,19 +39,18 @@
 
 \lstset{style=javastyle}
 
-\captionsetup[figure]{justification=centering}
 \def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
     T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
 \markboth{\hskip25pc Lindenmayer-Systeme }
 {Lindenmayer-Systeme}
 \begin{document}
 \title{Lindenmayer-Systeme-Test}
-\author{\parbox{\textwidth}{\centering Dana Lenzig, Luise Schäffel, Lea Vianne Eichler}}
+\author{\makebox[\textwidth][c]{Dana Lenzig, Luise Schäffel, Lea Eichler}}
 
 \maketitle
 
 \begin{abstract}
-instructions
+instructions uhfcuhacocjbaxcnoLS
 \end{abstract}
 
 \section{Einleitung} 
@@ -68,6 +70,8 @@ instructions
 \subsection{Produktionsregeln und Iterationen} 
 
 \subsection{Grafische Interpretation mittels Turtle-Grafik} 
+
+\subsection{Einsatz Heutzutage}
 
 \section{Konzeption und Implementierung} 
 
@@ -107,11 +111,13 @@ instructions
 
 \subsection{Klausuraufgabe 3: Analyse und Transfer} 
 
+
+\newpage
 \section{Literaturverzeichnis} 
 
-\subsection{Referenz auf externen BibTeX-Eintrag}
-
-Hier sieht man ein Zitat: \cite{schluessel_jahr}
+\nocite{Lindenmayer1968,Prusinkiewicz2003,Rozenberg1974}
+\bibliographystyle{IEEEtran}
+\bibliography{references}
 
 \subsection{Bilder}
 
@@ -124,9 +130,16 @@ Hier sieht man ein Zitat: \cite{schluessel_jahr}
 
 \begin{figure}[h]
     \centering
-    \subfigure[Beschreibung Bild1]{\includegraphics[width=0.24\textwidth]{img/image.png}}
-    \subfigure[Beschreibung Bild2]{\includegraphics[width=0.24\textwidth]{img/image.png}}
-
+    \begin{minipage}{0.24\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{img/image.png}
+        \caption*{Beschreibung Bild1}
+    \end{minipage}\hfill
+    \begin{minipage}{0.24\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{img/image.png}
+        \caption*{Beschreibung Bild2}
+    \end{minipage}
     \caption{Zwei Bilder nebeneinander}
     \label{fig:labeltest}
 \end{figure}
@@ -146,9 +159,4 @@ public class HelloWorld {
 }
 \end{lstlisting}
 
-\newpage
-
-\section{References}
-\bibliographystyle{IEEEtran}
-\bibliography{references}
 \end{document}

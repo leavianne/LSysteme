@@ -1,11 +1,25 @@
 @echo off
-REM Das command line interface von pdflatex ist etwas umstaendlich, daher muss man es mehrfach aufrufen, damit alle Referenzen korrekt gesetzt werden.
+setlocal
 
-pdflatex -interaction=nonstopmode main
-bibtex -terse main
-pdflatex -interaction=nonstopmode main
-pdflatex -interaction=nonstopmode main
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+if errorlevel 1 goto fehler
+
+bibtex main
+if errorlevel 1 goto fehler
+
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+if errorlevel 1 goto fehler
+
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+if errorlevel 1 goto fehler
 
 echo.
-echo Kompilierung abgeschlossen!
+echo Kompilierung abgeschlossen. Die PDF steht unter main.pdf.
 pause
+exit /b 0
+
+:fehler
+echo.
+echo Fehler bei der Kompilierung. Siehe main.log und die Ausgabe oben.
+pause
+exit /b 1
